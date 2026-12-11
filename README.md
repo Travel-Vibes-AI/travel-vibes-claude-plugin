@@ -1,6 +1,6 @@
 # Travel Vibes: Trip Itineraries
 
-Plan and book your whole trip in one place. Travel Vibes helps you plan trips by turning your preferences into full, bookable itineraries. Get a day-by-day plan with flights, accommodation, activities, budget, maps, and more. Save and edit your itinerary in Scratchpad, and share it with travel buddies. No forms or rigid templates. Just describe your vibe and get a ready-to-use plan. Trip planner in your language: Planificador de viajes, Planejador de viagens, Reiseplaner, Planificateur de voyage, Pianificatore di viaggi, Reisplanner, Планировщик путешествий, Planer podróży, 旅行规划, 旅行プランナー, 여행 플래너, מתכנן טיולים. Works in your language: viaje, Reise, viagem, viaggio, voyage, путешествие, podróż, 旅行, 여행, seyahat, reis, du lịch, טיול, подорож, resa, سفر, cestování, ταξίδι, matka, călătorie, putovanje, səyahət, perjalanan, ท่องเที่ยว.
+Plan and book your whole trip in one place. Travel Vibes helps you plan trips by turning your preferences into full, bookable itineraries. Get a day-by-day plan with flights, accommodation, activities, budget, maps, and more. Save and edit your itinerary in Scratchpad, and share it with travel buddies. No forms or rigid templates. Just describe your vibe and get a ready-to-use plan. In your language: viaje, Reise, viagem, viaggio, voyage, podróż, путешествие, 旅行, 여행, seyahat, du lịch, טיול, سفر.
 
 ## Set it up
 
